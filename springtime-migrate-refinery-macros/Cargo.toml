@@ -15,7 +15,7 @@ rust-version = "1.58"
 proc-macro = true
 
 [dependencies]
-itertools = "0.15.0"
+itertools = "0.16.0"
 proc-macro2 = "1.0.70"
 refinery-core = "0.10.0"
 syn = { version = "3.0.2", features = ["full"] }

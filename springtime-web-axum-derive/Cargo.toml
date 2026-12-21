@@ -14,7 +14,7 @@ readme = "README.md"
 proc-macro = true
 
 [dependencies]
-itertools = "0.15.0"
+itertools = "0.16.0"
 proc-macro2 = "1.0.70"
 quote = "1.0.33"
 syn = { version = "3.0.2", features = ["full"] }
